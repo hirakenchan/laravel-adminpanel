@@ -3,6 +3,7 @@
 /public/storage
 /public/images
 /storage/*.key
+/storage/oauth-*.key
 /vendor
 /.idea
 /.vagrant
